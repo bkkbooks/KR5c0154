@@ -1,0 +1,39 @@
+canonical_identifier: bkk:krp/KR5c0154/HFL/v1
+canonical_location: https://kanripo.org/bkk/KR5c0154/HFL/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 太上老君說常清靜經註(四)
+  date: '2015-08-29 00:48:41.362715'
+  source:
+    repository: kanripo
+    path: KR5c0154
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+  edition:
+    short: HFL
+    label: 【正統道藏・涵芬樓版】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5c0154_000-HFL.yaml, hash: 'sha256:47f7de89bace3ba4a14c693f444f30b4abf08ad977c03967c2f68d40eb271edd'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5c0154_000-HFL.markers.yaml, hash: 'sha256:e10df9255b50d5ede6e340bb4dcb64aeb21b3b92f51ef97c3506b149a4aae06e'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5c0154_HFL_000-001a
+    span:
+    - body
+    - 0
+    - 5481
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:0c4f7fc4369270b22d7befa72a9a64be4fca56f7dd4b46203e66fb1f7eb86b1c
